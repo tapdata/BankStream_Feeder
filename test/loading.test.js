@@ -57,7 +57,7 @@ test('local dry run clears each operation before writing its results', async () 
     })
   });
 
-  for (const database of ['Oracle', 'Db2 for i']) {
+  for (const database of ['Oracle', 'DB2 for i (AS400)']) {
     const start = events.findIndex(line => line.includes('Checking ' + database + ' connectivity'));
     assert.ok(start >= 0);
     assert.equal(events[start + 1], '\r\x1b[2K');
